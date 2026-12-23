@@ -1,0 +1,138 @@
+[
+  {
+    "type": "image",
+    "title": "CapAble",
+    "category": "Full-Stack",
+    "year": "2026",
+    "role": "Full-Stack & ML Developer · React, TypeScript, Node.js, Firebase, FastAPI, scikit-learn",
+    "description": "Campus Placement Intelligence Platform featuring candidate, employer, institution and faculty portals. Replaces self-claimed resumes with verifiable skill profiles and live telemetry. Includes ArcLight (FastAPI + scikit-learn logistic regression on 12,000+ hiring records) for salary-tier prediction, Gemini/Groq AI via a secure key-rotating proxy for resume tailoring and voice-based mock interviews, plus browser-based proctoring with face detection and tab-switch tracking.",
+    "media": "./Asset/img/projects/capable.png",
+    "image": "./Asset/img/projects/capable.png"
+  },
+  {
+    "type": "render",
+    "title": "Bharat Intelligence",
+    "category": "AI / LLM",
+    "year": "Apr 2026",
+    "role": "AI Architect & Full-Stack · Next.js 16, React 19, TypeScript, Supabase, D3.js, Leaflet, Three.js",
+    "description": "AI-Powered National Decision & Civic Governance Platform with a multi-LLM pipeline (Groq, NVIDIA, Gemini) featuring automatic API fallback and key rotation. Integrates real-time RSS feeds, World Bank APIs and financial markets across six strategic domains. Offers knowledge graphs, news bias comparison, crisis simulations, geospatial visualizations and a citizen portal with AI assistant ARIA, scheme discovery and grievance classification.",
+    "media": "./Asset/img/projects/bharat-final.png",
+    "image": "./Asset/img/projects/bharat-final.png",
+    "renders": [
+      {
+        "solid": "./Asset/img/projects/bharat-raw.svg",
+        "final": "./Asset/img/projects/bharat-final.png"
+      }
+    ]
+  },
+  {
+    "type": "image",
+    "title": "CogniFlow AI",
+    "category": "AI / LLM",
+    "year": "Jun 2026",
+    "role": "2nd Position, Vibe Coding Hackathon · React, TypeScript, FastAPI, LangGraph, Python, SQL",
+    "description": "Enterprise Decision Intelligence & Governance Platform for KPI tracking, reporting and automated business insights. Developed RuleGPT using Groq (Llama 3.3 70B) and Gemini to convert natural-language business policies into executable JSON Logic rules. Implements decision explainability, bias detection, compliance auditing, drift monitoring (PSI, KS statistics), Monte Carlo simulations and A/B rule testing.",
+    "media": "./Asset/img/projects/cogniflow.png",
+    "image": "./Asset/img/projects/cogniflow.png"
+  },
+  {
+    "type": "image",
+    "title": "MailIQ",
+    "category": "Full-Stack",
+    "year": "2025",
+    "role": "1st Prize, STACK SPRINT 1.0 · React, Node.js, PostgreSQL, Gmail API, Twilio, Claude Sonnet",
+    "description": "AI-Powered Email Management Platform built for automated email organization, prioritization and workflow automation with sender-based sorting and dynamic keyword filters. Features an LLM-based triage agent (Claude Sonnet) to identify genuine deadlines and extract actionable tasks, paired with Twilio Voice API for automated phone alerts and PostgreSQL-based rate limiting.",
+    "media": "./Asset/img/projects/mailiq.png",
+    "image": "./Asset/img/projects/mailiq.png"
+  },
+  {
+    "type": "image",
+    "title": "Underwater Perception Pipeline",
+    "category": "Deep Learning",
+    "year": "Feb 2026",
+    "role": "1st Prize, Pre AI Summit Hackathon (IIT Ropar) · EnhancementNet, YOLO, 2D/3D CNNs",
+    "description": "Built an underwater image enhancement and visual perception pipeline using EnhancementNet, YOLO and 2D/3D CNNs to correct color distortion, haze and low contrast, followed by accurate object-level analysis.",
+    "media": "./Asset/img/projects/underwater.svg",
+    "image": "./Asset/img/projects/underwater.svg"
+  },
+  {
+    "type": "image",
+    "title": "3D MRI Alzheimer's Classifier",
+    "category": "Deep Learning",
+    "year": "Mar 2026",
+    "role": "2nd Prize, Peace of Code Hackathon (IIT Ropar) · 3D T1-weighted MRI, Deep Learning",
+    "description": "MRI-based deep learning classifier distinguishing Cognitively Normal, Mild Cognitive Impairment and Alzheimer's Disease using 3D T1-weighted scans combined with clinical metadata.",
+    "media": "./Asset/img/projects/mri-classifier.svg",
+    "image": "./Asset/img/projects/mri-classifier.svg"
+  },
+  {
+    "type": "image",
+    "title": "NeuroSync",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611092906 · Wearable Bio-Signal AI",
+    "description": "AI-Assisted Wearable Circadian Sleep and Cognitive Optimization System integrating EEG, heart rate, SpO2 and motion sensors. Features a 'Smart Don't Wake Me Yet' mechanism, adaptive circadian lighting, silent haptic alerts, red-light cognitive enhancement, voice recognition and on-device AI processing.",
+    "media": "./Asset/img/projects/patent-neurosync.svg",
+    "image": "./Asset/img/projects/patent-neurosync.svg"
+  },
+  {
+    "type": "image",
+    "title": "Smart Photonic Sleep Mask",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611092904 · Adaptive Photonic Hardware",
+    "description": "Intelligent sleep mask integrating circadian light therapy and neuro-adaptive sleep monitoring. Uses multi-spectrum LEDs to simulate natural sunrise and sunset, with EEG and motion sensors for optimal wake-up timing and mobile app analytics.",
+    "media": "./Asset/img/projects/patent-photonic.svg",
+    "image": "./Asset/img/projects/patent-photonic.svg"
+  },
+  {
+    "type": "image",
+    "title": "AquaCool Skin",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611114827 · Atmospheric Water & Cooling",
+    "description": "Dual-function layered surface for atmospheric water harvesting and passive cooling. Combines radiative cooling and condensation layers with a hydrophilic-hydrophobic transport system for pump-free water collection and modular building integration.",
+    "media": "./Asset/img/projects/patent-aquacool.svg",
+    "image": "./Asset/img/projects/patent-aquacool.svg"
+  },
+  {
+    "type": "image",
+    "title": "ENERGIVIEW",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611114830 · Smart Electrochromic Glass",
+    "description": "Self-healing, energy-generating, sensor-controlled electrochromic smart window system integrating transparent solar energy generation, automatic tinting, environmental sensing (sunlight, temperature, rain, dust, impacts) and automated protective blinds.",
+    "media": "./Asset/img/projects/patent-energiview.svg",
+    "image": "./Asset/img/projects/patent-energiview.svg"
+  },
+  {
+    "type": "image",
+    "title": "SafeLift",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611119280 · Predictive Safety Hardware",
+    "description": "Intelligent vehicle jack with predictive AI stabilization using load, tilt, vibration and ground-contact sensors, servo-operated lateral support plates, a four-chamber inflatable emergency cushion and automated safety alerts.",
+    "media": "./Asset/img/projects/patent-safelift.svg",
+    "image": "./Asset/img/projects/patent-safelift.svg"
+  },
+  {
+    "type": "image",
+    "title": "DevoidX",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611106954 · Hardware Security Architecture",
+    "description": "Hardware-enforced secure dual-mode mobile device featuring Monk Mode and Smart Mode with hardware time-lock protection, location/time-based switching, autonomous storage and an auto-detachable security module.",
+    "media": "./Asset/img/projects/patent-devoidx.svg",
+    "image": "./Asset/img/projects/patent-devoidx.svg"
+  },
+  {
+    "type": "image",
+    "title": "ThermaVent",
+    "category": "Patents",
+    "year": "2026",
+    "role": "Patent Application No. 202611112995 · Passive Fire Safety System",
+    "description": "Passive heat-activated automatic fire escape window system using a bi-metal thermal actuator and spring-loaded hinge to open automatically without electricity or batteries, with adjustable temperature trigger and manual reset.",
+    "media": "./Asset/img/projects/patent-thermavent.svg",
+    "image": "./Asset/img/projects/patent-thermavent.svg"
+  }
+]

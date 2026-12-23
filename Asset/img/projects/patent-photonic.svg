@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <radialGradient id="g" cx="78%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#3b0a10" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <g fill="none" stroke="#e32b3c" stroke-opacity="0.22" stroke-width="1.5"><circle cx="950" cy="330" r="190"/><circle cx="950" cy="330" r="130"/><circle cx="950" cy="330" r="70"/></g>
+  <rect x="48" y="48" width="1104" height="624" fill="none" stroke="#f2efeb" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="78" y="168" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#e32b3c">PATENT FILING · APP 202611092904</text>
+  <text x="78" y="348" font-family="Anton, Impact, Arial, sans-serif" font-size="88" fill="#f2efeb" letter-spacing="1">SMART PHOTONIC MASK</text>
+  <text x="78" y="406" font-family="Manrope, Arial, sans-serif" font-size="25" fill="#a09c9a">Circadian adaptive sunrise wake simulation system</text>
+  <line x1="78" y1="560" x2="1122" y2="560" stroke="#e32b3c" stroke-opacity="0.48" stroke-width="1.5"/>
+  <text x="78" y="612" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#f2efeb" fill-opacity="0.85">MULTI-SPECTRUM LEDS · EEG SLEEP STAGING</text>
+  <circle cx="1090" cy="162" r="7" fill="#e32b3c"/>
+</svg>

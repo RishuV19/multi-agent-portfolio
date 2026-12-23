@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <pattern id="bgrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e32b3c" stroke-opacity="0.10" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="#0d0b0c"/>
+  <rect width="1200" height="675" fill="url(#bgrid)"/>
+  <g stroke="#f2efeb" stroke-opacity="0.35" fill="none" stroke-width="1.2">
+    <rect x="48" y="48" width="1104" height="64"/>
+    <rect x="48" y="132" width="240" height="495"/>
+    <rect x="308" y="132" width="584" height="340"/>
+    <rect x="308" y="492" width="584" height="135"/>
+    <rect x="912" y="132" width="240" height="495"/>
+    <circle cx="600" cy="302" r="118" stroke-dasharray="6 6"/>
+    <circle cx="600" cy="302" r="72" stroke="#e32b3c" stroke-opacity="0.7"/>
+    <line x1="420" y1="302" x2="780" y2="302" stroke-dasharray="4 6"/>
+    <line x1="600" y1="160" x2="600" y2="444" stroke-dasharray="4 6"/>
+    <path d="M 340 580 L 420 535 L 510 562 L 610 518 L 710 548 L 855 512" stroke="#e32b3c" stroke-opacity="0.8" stroke-width="2"/>
+    <circle cx="600" cy="302" r="6" fill="#e32b3c"/>
+    <circle cx="545" cy="260" r="4" fill="#f2efeb"/>
+    <circle cx="665" cy="340" r="4" fill="#f2efeb"/>
+    <circle cx="630" cy="245" r="4" fill="#e32b3c"/>
+  </g>
+  <g font-family="Manrope, Arial, sans-serif" font-size="13" fill="#a09c9a" letter-spacing="2">
+    <text x="72" y="85">BHARAT_INTEL :: MULTI-LLM SYSTEM WIREFRAME</text>
+    <text x="72" y="168">DATA SOURCES</text>
+    <text x="72" y="205" fill="#f2efeb" fill-opacity="0.65">+ RSS FEEDS</text>
+    <text x="72" y="235" fill="#f2efeb" fill-opacity="0.65">+ WORLD BANK API</text>
+    <text x="72" y="265" fill="#f2efeb" fill-opacity="0.65">+ FINANCIAL MARKETS</text>
+    <text x="72" y="320">ORCHESTRATION</text>
+    <text x="72" y="355" fill="#e32b3c">GROQ -&gt; NVIDIA -&gt; GEMINI</text>
+    <text x="72" y="385" fill="#f2efeb" fill-opacity="0.65">AUTO-FALLBACK PROXY</text>
+    <text x="936" y="168">MODULES</text>
+    <text x="936" y="205" fill="#f2efeb" fill-opacity="0.65">ARIA ASSISTANT</text>
+    <text x="936" y="235" fill="#f2efeb" fill-opacity="0.65">KNOWLEDGE GRAPH</text>
+    <text x="936" y="265" fill="#f2efeb" fill-opacity="0.65">CRISIS SIMULATOR</text>
+    <text x="936" y="295" fill="#f2efeb" fill-opacity="0.65">D3 / LEAFLET / 3JS</text>
+  </g>
+</svg>

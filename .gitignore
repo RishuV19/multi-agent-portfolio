@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+file_00000000fd848211b5322f3e8240344c.png
+.vercel
